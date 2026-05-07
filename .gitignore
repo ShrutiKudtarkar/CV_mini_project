@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+backend/uploads/*
+backend/outputs/*
+backend/*.log
+backend/selfie_segmenter.tflite
+backend/deeplab_v3.tflite
+
+# Node / React
+node_modules/
+dist/
+.DS_Store
+*.local
+
+# Artifacts & System
+.gemini/
+scratch/
+task.md
+implementation_plan.md
+walkthrough.md
